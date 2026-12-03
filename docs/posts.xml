@@ -130,7 +130,21 @@
 
 
 <!--Include academic icons or buttons-->
-<!-- 
+<!--
+Tell Google the site name is "Jiugeng Sun". Without this, *.github.io subdomains
+fall back to the domain owner's name ("GitHub") in search results.
+https://developers.google.com/search/docs/appearance/site-names
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Jiugeng Sun",
+  "alternateName": "Jiugeng Sun / 孙久耕",
+  "url": "https://sunjiugeng.github.io/"
+}
+</script>
+<!--
 Load Academicons v1: https://jpswalsh.github.io/academicons/
 -->
 <p><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"></p>
@@ -200,7 +214,21 @@ Urban Sustainability</em>, accepted, August 10. <a href="https://doi.org/10.1038
 
 
 
-<!-- 
+<!--
+Tell Google the site name is "Jiugeng Sun". Without this, *.github.io subdomains
+fall back to the domain owner's name ("GitHub") in search results.
+https://developers.google.com/search/docs/appearance/site-names
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Jiugeng Sun",
+  "alternateName": "Jiugeng Sun / 孙久耕",
+  "url": "https://sunjiugeng.github.io/"
+}
+</script>
+<!--
 Load Academicons v1: https://jpswalsh.github.io/academicons/
 -->
 <p><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"></p>
@@ -456,7 +484,21 @@ arXiv:2604.12545</em>. April 14. <a href="https://doi.org/10.48550/arXiv.2604.12
 </figure>
 </div>
 <!--Include academic icons or bottons-->
-<!-- 
+<!--
+Tell Google the site name is "Jiugeng Sun". Without this, *.github.io subdomains
+fall back to the domain owner's name ("GitHub") in search results.
+https://developers.google.com/search/docs/appearance/site-names
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Jiugeng Sun",
+  "alternateName": "Jiugeng Sun / 孙久耕",
+  "url": "https://sunjiugeng.github.io/"
+}
+</script>
+<!--
 Load Academicons v1: https://jpswalsh.github.io/academicons/
 -->
 <p><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"></p>
@@ -535,7 +577,21 @@ System Demonstrations)</em> (Vienna, Austria), July, 148–58. <a href="https://
 
 
 <!--Include academic icons or buttons-->
-<!-- 
+<!--
+Tell Google the site name is "Jiugeng Sun". Without this, *.github.io subdomains
+fall back to the domain owner's name ("GitHub") in search results.
+https://developers.google.com/search/docs/appearance/site-names
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Jiugeng Sun",
+  "alternateName": "Jiugeng Sun / 孙久耕",
+  "url": "https://sunjiugeng.github.io/"
+}
+</script>
+<!--
 Load Academicons v1: https://jpswalsh.github.io/academicons/
 -->
 <p><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"></p>
@@ -612,7 +668,21 @@ LIME.”</span> <em>Workshop on Visual Analytics in Healthcare
 
 
 <!--Include academic icons or buttons-->
-<!-- 
+<!--
+Tell Google the site name is "Jiugeng Sun". Without this, *.github.io subdomains
+fall back to the domain owner's name ("GitHub") in search results.
+https://developers.google.com/search/docs/appearance/site-names
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Jiugeng Sun",
+  "alternateName": "Jiugeng Sun / 孙久耕",
+  "url": "https://sunjiugeng.github.io/"
+}
+</script>
+<!--
 Load Academicons v1: https://jpswalsh.github.io/academicons/
 -->
 <p><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"></p>
